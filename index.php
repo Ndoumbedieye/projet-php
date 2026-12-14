@@ -5,7 +5,7 @@ require_once __DIR__ . '/src/utils.php';
 
 function main(): void
 {
-    echo afficherMessage("Hello, GitHub!");
+    echo afficherMessage("Bienvenue sur projet-php !");
 }
 
 main();
